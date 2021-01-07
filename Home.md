@@ -31,10 +31,31 @@ for example:
 ***
 * **in plot the program produces a randomly graph so that between each edge of a large nodes to a small edge the edge is red, else the edge is green**
 
-The program ran fast relative to NetWork program,
-A run time check was done between the programs we did in Java and this program and the program in NetWork.
+The program ran time check relative to NetWork program,
+A run time check was done between the programs we did in Java, this program and the program in NetWork.
 The results can be seen in the graph below (the numbers are run times in seconds)
-![](https://github.com/LIADN7/Directed-and-weighted-graph-on-Py/blob/master/imgs/java-python2.png)
+
+
+
+**Graph construction**
+
+![](https://github.com/LIADN7/Directed-and-weighted-graph-on-Py/blob/master/imgs/do-Graph.png)
+
+
+**shortest path**
+
+![](https://github.com/LIADN7/Directed-and-weighted-graph-on-Py/blob/master/imgs/shortest-path.png)
+
+
+**connected component**
+
+![](https://github.com/LIADN7/Directed-and-weighted-graph-on-Py/blob/master/imgs/component.png)
+
+
+**connected components**
+
+![](https://github.com/LIADN7/Directed-and-weighted-graph-on-Py/blob/master/imgs/components.png)
+
 
 
 

@@ -16,5 +16,7 @@ the GraphAlgo has:
 * connected_component -> finds the Strongly Connected Component(SCC) of that node.
 * connected_components -> finds all the Strongly Connected Component(SCC) in the graph.
 * plot_graph -> draw the graph on Plot so the edge in the high NodeKey to the low is red else the edge is green.
-   **(Sample image)**
+
+  **(Sample image)**
+
 ![](https://github.com/LIADN7/Directed-and-weighted-graph-on-Py/blob/master/imgs/check1-picture2.png)

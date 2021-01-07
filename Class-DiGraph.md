@@ -1,4 +1,4 @@
-Class DiGraph
+**Class DiGraph**
 ***
 
 the class DiGraph presents the information of a directed_weighted_graph type. also has the option to ask if two nodes are connected and get the wieght of the edge between them. connecet between two nodes with direction or disconnect, get all the information about node in the graph ,to add and delete nodes ,and has the information about the edge ,nodes sizes, and how much changes was made in the graph. use in dictionary method -

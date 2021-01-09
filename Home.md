@@ -36,28 +36,48 @@ A run time check was done between the programs we did in Java, this program and 
 The results can be seen in the graph below (the numbers are run times in seconds)
 
 
+**Tested on a computer**
+
+***
+
+![](https://github.com/LIADN7/Directed-and-weighted-graph-on-Py/blob/master/imgs/PC-chack.png)
+
 
 **Graph construction**
 
-![](https://github.com/LIADN7/Directed-and-weighted-graph-on-Py/blob/master/imgs/do-Graph.png)
+![](https://github.com/LIADN7/Directed-and-weighted-graph-on-Py/blob/master/imgs/do%20graph.png)
 
 
 **shortest path**
 
-![](https://github.com/LIADN7/Directed-and-weighted-graph-on-Py/blob/master/imgs/shortest-path.png)
+![](https://github.com/LIADN7/Directed-and-weighted-graph-on-Py/blob/master/imgs/shortest%20path.png)
 
 
 **connected component**
 
-![](https://github.com/LIADN7/Directed-and-weighted-graph-on-Py/blob/master/imgs/component.png)
+![](https://github.com/LIADN7/Directed-and-weighted-graph-on-Py/blob/master/imgs/connected_component(node-0).png)
 
 
 **connected components**
 
-![](https://github.com/LIADN7/Directed-and-weighted-graph-on-Py/blob/master/imgs/components.png)
+![](https://github.com/LIADN7/Directed-and-weighted-graph-on-Py/blob/master/imgs/connected_components.png)
 
 
 
+***
+
+To see run times you need to run the classes:
+1) Compare_Graph
+2) Compare_net
+
+* Compare_Graph:
+Checking out the program we built ... printing times of graph construction, shortest path, and connected components
+
+* Compare_net: 
+Which prints times of graph construction and short cut
+
+
+(connected components the bindings of 8,000_1,000. 10,000_80.00. 20,000. 30,000 full-time lengths so we did not run them)
 
 ***
 
